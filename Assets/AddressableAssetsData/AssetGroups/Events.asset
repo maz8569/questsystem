@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Events
+  m_EditorClassIdentifier: 
+  m_GroupName: Events
+  m_GUID: 696d974c0bd05ec48bd73100da3d6a53
+  m_SerializeEntries:
+  - m_GUID: aed3f8f832f85d145982139b68372324
+    m_Address: Assets/Events
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Events
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 5db8f17ff7bed884999d1712e062b973, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 441369c0fd1e5774d80ed0dad8018a6a, type: 2}
+    - {fileID: 11400000, guid: bbb2d81d42fba754591f45cb75cf4bdd, type: 2}

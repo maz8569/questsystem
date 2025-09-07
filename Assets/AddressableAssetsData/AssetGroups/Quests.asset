@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Quests
+  m_EditorClassIdentifier: 
+  m_GroupName: Quests
+  m_GUID: 6c7e5412c6f42a14e954657d170a1211
+  m_SerializeEntries:
+  - m_GUID: 10eb29bc9b5600a4787ff239e57390ec
+    m_Address: Assets/Quests/CollectApplesQuest/CollectApples.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Quests
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd6f5a20211cd9d4e8ad362e2d104f6d
+    m_Address: Assets/Quests/CollectApplesQuest/SaveTheCat.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Quests
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 5db8f17ff7bed884999d1712e062b973, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 68b77c16d5b02b94aa9f8cd0f33e253d, type: 2}
+    - {fileID: 11400000, guid: 5316c3006f73dd244a245aaa29928f63, type: 2}

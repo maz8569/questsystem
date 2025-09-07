@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f554bf25ae260a14ba414632d1710f34, type: 3}
+  m_Name: CollectApples
+  m_EditorClassIdentifier: 
+  <id>k__BackingField: CollectApples
+  displayName: Collect apples
+  autoCompleteOnFinishSteps: 0
+  prerequisiteQuests: []
+  questStepPrefabs:
+  - {fileID: 1375138487771648166, guid: 4ed2aca61539fec499da4c2122cf69d5, type: 3}
+  coinRewards: 10
